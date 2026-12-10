@@ -108,6 +108,12 @@ Switching your account protects what that account controls. Apps, bridges and la
 
 </ExpandableCard>
 
+<ExpandableCard title="What if a powerful quantum computer arrives sooner than expected?" eventCategory="/roadmap/security/quantum-resistance" eventName="clicked what if a powerful quantum computer arrives sooner than expected?">
+
+Researchers have sketched a fallback, but it is not a decided plan. In 2024, Vitalik Buterin [described a hard fork for a quantum emergency](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901): undo the blocks where large-scale theft began, pause ordinary account transactions, and let most people recover their funds by proving they know the secret their key was created from, such as a seed phrase. The [post-quantum roadmap](https://pq.ethereum.org/roadmap/) also lists a minimum viable contingency (MV-PQ), meant to keep Ethereum running with reduced guarantees if the full upgrade isn't ready in time. Both are last resorts, and the aim is to finish the switch to quantum-safe signatures long before either is needed.
+
+</ExpandableCard>
+
 ## Learn more {#further-reading}
 
 - [pq.ethereum.org](https://pq.ethereum.org) - _Ethereum Foundation_: plans, progress and research on Ethereum's post-quantum work

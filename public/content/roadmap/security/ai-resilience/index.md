@@ -83,7 +83,6 @@ AI resilience shares its timeline with the [move to quantum-safe cryptography](/
 - **January 2027:** a planned review of the timeline&#x2060;<sup>[[8]](#further-reading)</sup>
 - **First quarter of 2027 (planned):** the Ethereum Foundation favors shipping the Hegotá upgrade, which would let wallets start offering quantum-safe signatures&#x2060;<sup>[[7]](#further-reading)</sup>
 - **First half of 2027 (target):** quantum-resistant transactions on Mainnet, with the upgrade for validators ready to follow&#x2060;<sup>[[8]](#further-reading)</sup>
-- **End of 2027 (goal):** post-quantum security, [as the Ethereum Foundation set out on December 2, 2026](https://x.com/ethereumfndn/status/2128199550837948711)
 
 <LinkWithArrow href="https://pq.ethereum.org">Follow the latest on Ethereum's post-quantum and AI security work</LinkWithArrow>
 
